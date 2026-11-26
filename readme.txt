@@ -2,9 +2,9 @@
 Contributors: storychief
 Tags: StoryChief, Polylang
 Requires at least: 5.2
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -30,6 +30,9 @@ This plugin requires the main plugin [StoryChief](https://wordpress.org/plugins/
 == Screenshots ==
 
 == Changelog ==
+
+= 1.0.7 =
+* Tested up to WordPress 7.2
 
 = 1.0.6 =
 * improvement: tested up to WP 7.0
